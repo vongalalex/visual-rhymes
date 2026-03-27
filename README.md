@@ -5,7 +5,7 @@ This repository contains the data and analysis scripts for the "Visual Rhymes" p
 ## Project Structure
 
 - `data/`
-  - `raw/`: Raw datasets (`dataset_visual_rhyme.csv`, `visual_rhymes_rows.csv`, etc.)
+  - `raw/`: Raw datasets (`dataset_visual_rhyme.csv`, `visual_rhymes_rows.csv`)
   - `external/`: External resources such as GloVe word embeddings.
 - `src/`
   - `python/`: Python scripts for computing basic word frequencies, preprocessing, and generating exploratory word clouds.
@@ -13,8 +13,7 @@ This repository contains the data and analysis scripts for the "Visual Rhymes" p
 - `results/`
   - `figures/`: Visualizations (e.g., word clouds, matrices heatmaps).
   - `tables/`: Generated CSV data with computed word frequencies.
-  - `statistics/`: R workspaces, execution histories, and JASP statistical files.
-- `docs/`: Relevant manuscripts, reports, and papers.
+- `docs/`: Doen's thesis paper.
 - `resources/`: NLP tutorials and additional resource materials.
 
 ## Setup & Requirements
